@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_traffic">Traffic</string>
+    <string name="nav_proxies">Proxies</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_ai">Device AI</string>
+    <string name="relay_channel_name">Local Proxy Relay</string>
+    <string name="relay_channel_desc">Status notification for the active local HTTP/CONNECT diagnostic relay.</string>
+    <string name="relay_notification_title">NetPulse Proxy Relay Active</string>
+    <string name="relay_notification_text">Listening on 127.0.0.1:8899</string>
+</resources>

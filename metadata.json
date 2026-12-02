@@ -1,0 +1,6 @@
+{
+  "name": "NetPulse",
+  "description": "Network diagnostics, local traffic monitor, multi-proxy browser, and local diagnostic shell utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
